@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Scanned documents and ID cards are personal data: keep them out of git.
+data/raw/*
+data/output/*
+data/debug/*
+!data/**/.gitkeep
+
+# Local assistant notes
+CLAUDE.md
+.claude/

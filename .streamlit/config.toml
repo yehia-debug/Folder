@@ -1,0 +1,7 @@
+# Photos of IDs stay on this PC: not reachable from the network, no usage stats.
+[server]
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
